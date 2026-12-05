@@ -114,27 +114,11 @@ export default defineConfig({
 
   workers: process.env.CI ? 1 : undefined,
 
-  // reporter: 'html',
+  reporter: 'html',
 
-  // use: {
-  //   trace: 'on-first-retry',
-  // },
-
-
-
-   reporter: [
-        ['list'],
-        ['html', {
-            outputFolder: 'playwright-report',
-            open: 'never'
-        }]
-    ],
-
-    use: {
-        headless: true,
-        screenshot: 'only-on-failure',
-        trace: 'retain-on-failure'
-    },
+  use: {
+    trace: 'on-first-retry',
+  },
 
 
   projects: [
