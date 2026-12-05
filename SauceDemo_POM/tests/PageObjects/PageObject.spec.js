@@ -26,7 +26,7 @@ const { BaseClass } = require("../BaseClass/BaseClass.spec");
         this.zipcode=this.page.locator("xpath=//input[@id='postal-code']");
         this.continuebutton=this.page.locator("xpath=//input[@id='continue']");
         this.finishbutton=this.page.locator("xpath=//button[@id='finish']");
-        this.backtohome=this.page.locator("xpath=//button[@id='back-to-products']");
+        this.backtohome=this.page.locator("xpath=//button[@id='back-to-products']");       
 
     }
 }

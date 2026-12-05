@@ -1,4 +1,5 @@
 const { PageObject } = require("../PageObjects/PageObject.spec.js");
+const { test,expect } = require('@playwright/test');
 //const { PageObject } = require("../PageObjects/PageObject.spec.js");
 
 export class PageAction extends PageObject{
@@ -69,7 +70,7 @@ export class PageAction extends PageObject{
     }
     async waitforsometime(seconds)
     {
-        await this.page.waitForTimeout(seconds);
-        
+        await this.page.waitForTimeout(seconds);   
     }
+
 }
