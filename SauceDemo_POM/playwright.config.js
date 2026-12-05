@@ -102,7 +102,7 @@ import { defineConfig, devices } from '@playwright/test';
 
 export default defineConfig({
 
-  testDir: './tests',
+  testDir: './tests/TestScripts',
 
   timeout: 90000,
 
@@ -135,7 +135,7 @@ export default defineConfig({
         screenshot: 'only-on-failure',
         trace: 'retain-on-failure'
     },
-    
+
 
   projects: [
 
