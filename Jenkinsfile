@@ -31,7 +31,7 @@ pipeline {
         stage('Install Playwright Browser') {
             steps {
                 dir('SauceDemo_POM') {
-                    bat 'npx playwright install chromium'
+                    bat 'npx playwright install chromium firefox webkit'
                 }
             }
         }
